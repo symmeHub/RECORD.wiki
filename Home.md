@@ -5,13 +5,10 @@
 
 However, those deviations are often overlooked and therefore inadequately addressed, to the detriment of patients' psychotherapies. The difficulty lies in conducting quantitative assessments of body schema, which require not only questionnaires but also quantitative motor skill tests. In medical and psychological research, body schema has been assessed using passability tasks, that consist in examining the shoulder rotation of individuals when walking through adjustable apertures.
 
-![Image](https://github.com/user-attachments/assets/c73c30dd-fafa-49e5-9cf6-a5f5989c2e81)
 
-For the aperture task test, the subject is wearing a _Shoulder Pod_ and is asked to walk toward a doorway. Each wireless TBS is positioned at fixed distance to the door.
 
-##### Instruments de mesures et mise en oeuvre  
-
-The full setup, presented consists of :
+#### The RECORD setup
+For the aperture task test, the subject is wearing a _Shoulder Pod_ and is asked to walk toward a doorway. Each wireless TBS is positioned at fixed distance to the door. The full setup, presented consists of :
  
 * 1 wireless IMU _Shoulder Pod_
 * 4 wireless custom made _Through-Beam Sensor Pod_ (_TBS Pod_)
@@ -19,3 +16,6 @@ The full setup, presented consists of :
 * A slidding door
 
 An application running on a Docker container, synchronizes the pods, acquires, records the data and computes the shoulder rotation angles.
+
+![Image](https://github.com/user-attachments/assets/c73c30dd-fafa-49e5-9cf6-a5f5989c2e81)
+
