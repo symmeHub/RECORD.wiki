@@ -1,3 +1,9 @@
+Disorders of body schema, a mental representation of the body that serves action, are central to various psychopathologies (e.g., eating disorders, schizophrenia) and medical conditions (e.g., obesity, surgeries, neurology). For these patients, there is a deviation of body representation from the boundaries of their biological body. 
+![Image](https://github.com/user-attachments/assets/61cee25b-8ef7-4f55-abb4-65035b00f5c4)
+
+
+However, those deviations are often overlooked and therefore inadequately addressed, to the detriment of patients' psychotherapies. The difficulty lies in conducting quantitative assessments of body schema, which require not only questionnaires but also quantitative motor skill tests.
+
 ![Image](https://github.com/user-attachments/assets/c73c30dd-fafa-49e5-9cf6-a5f5989c2e81)
 
 For the aperture task test, the subject is wearing a _Shoulder Pod_ and is asked to walk toward a doorway. Each wireless TBS is positioned at fixed distance to the door.
