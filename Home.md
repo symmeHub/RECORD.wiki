@@ -3,7 +3,7 @@
 
 ![Image](https://github.com/user-attachments/assets/c1d71623-6064-45bf-bd97-185d389aea4f)
 
-However, those deviations are often overlooked and therefore inadequately addressed, to the detriment of patients' psychotherapies. The difficulty lies in conducting quantitative assessments of body schema, which require not only questionnaires but also quantitative motor skill tests.
+However, those deviations are often overlooked and therefore inadequately addressed, to the detriment of patients' psychotherapies. The difficulty lies in conducting quantitative assessments of body schema, which require not only questionnaires but also quantitative motor skill tests. In medical and psychological research, body schema has been assessed using passability tasks, that consist in examining the shoulder rotation of individuals when walking through adjustable apertures.
 
 ![Image](https://github.com/user-attachments/assets/c73c30dd-fafa-49e5-9cf6-a5f5989c2e81)
 
