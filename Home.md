@@ -4,11 +4,11 @@
 </p>
   </div>
   <div style="float: left; margin-right 1em;">
-    <img src=![Image](https://github.com/user-attachments/assets/c1d71623-6064-45bf-bd97-185d389aea4f)>
+    ![Image](https://github.com/user-attachments/assets/c1d71623-6064-45bf-bd97-185d389aea4f)
   </div>
 </div>
 
-
+    ![Image](https://github.com/user-attachments/assets/c1d71623-6064-45bf-bd97-185d389aea4f)
 
 However, those deviations are often overlooked and therefore inadequately addressed, to the detriment of patients' psychotherapies. The difficulty lies in conducting quantitative assessments of body schema, which require not only questionnaires but also quantitative motor skill tests.
 
