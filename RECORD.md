@@ -35,7 +35,7 @@ An application running on a Docker container, synchronizes the pods, acquires, r
   <td>https://eu.mouser.com/ProductDetail/Seeed-Studio/102010636?qs=sGAEpiMZZMuqBwn8WqcFUjg%252BG1hlSMIP0F1ZoZTWMTaX2wYW3M%252Bc5g%3D%3D)](https://eu.mouser.com/ProductDetail/Adafruit/2472?qs=N%2F3wi2MvZWDmk8dteqdybw%3D%3D</td>
 </tr>
   <td> LiPo Battery </td>
-  <td> </td>
+  <td> https://eu.mouser.com/ProductDetail/Adafruit/3898?qs=byeeYqUIh0NUfilp6w7tLA%3D%3D </td>
 </tr>
 <tr>
   <td> 3M Red dot elecrode 2560 </td>
