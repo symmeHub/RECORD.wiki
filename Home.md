@@ -4,7 +4,7 @@
 </p>
   </div>
   <div style="float: left; margin-right 1em;">
-    ![Image](https://github.com/user-attachments/assets/c1d71623-6064-45bf-bd97-185d389aea4f)
+    <img src=![Image](https://github.com/user-attachments/assets/c1d71623-6064-45bf-bd97-185d389aea4f)>
   </div>
 </div>
 
