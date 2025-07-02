@@ -20,3 +20,6 @@ An application running on a Docker container, synchronizes the pods, acquires, r
 ![Image](https://github.com/user-attachments/assets/c73c30dd-fafa-49e5-9cf6-a5f5989c2e81)
 
 
+
+#### List of Components
+
