@@ -22,7 +22,7 @@ An application running on a Docker container, synchronizes the pods, acquires, r
 
 
 #### Shoulder Pod list of Components
-![Image](https://github.com/user-attachments/assets/b2187eac-7e7a-4c1d-8901-fa6e695131eb)
+![Image](https://github.com/user-attachments/assets/032a15ab-3642-44b4-9317-4dfbb52f3cac)
 
 <table>
 <tbody>
