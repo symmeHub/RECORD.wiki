@@ -3,6 +3,17 @@
 
 ![Image](https://github.com/user-attachments/assets/c1d71623-6064-45bf-bd97-185d389aea4f)
 
+<table>
+<tbody>
+<tr>
+  <td>Disorders of body schema, a mental representation of the body that serves action, are central to various psychopathologies (e.g., eating disorders, schizophrenia) and medical conditions (e.g., obesity, surgeries, neurology). For these patients, there is a deviation of body representation from the boundaries of their biological body.</td>
+  <td>![Image](https://github.com/user-attachments/assets/c1d71623-6064-45bf-bd97-185d389aea4f)</td>
+</tr>
+</tbody>
+</table>
+
+
+
 However, those deviations are often overlooked and therefore inadequately addressed, to the detriment of patients' psychotherapies. The difficulty lies in conducting quantitative assessments of body schema, which require not only questionnaires but also quantitative motor skill tests. In medical and psychological research, body schema has been assessed using passability tasks, that consist in examining the shoulder rotation of individuals when walking through adjustable apertures.
 
 
