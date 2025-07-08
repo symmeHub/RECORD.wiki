@@ -42,16 +42,16 @@ An application running on a Docker container, synchronizes the pods, acquires, r
 <tr>
   <td>Seeed Studio XIAO ESP32C3</td>
   <td>1</td>
-  <td><a href="https://eu.mouser.com/ProductDetail/Seeed-Studio/102010636?qs=sGAEpiMZZMuqBwn8WqcFUjg%252BG1hlSMIP0F1ZoZTWMTaX2wYW3M%252Bc5g%3D%3D"><img src="https://commons.wikimedia.org/wiki/File:Mouser_Electronics_logo.svg" alt="Mouser" height="40"></a></td>
+  <td><a href="https://eu.mouser.com/ProductDetail/Seeed-Studio/102010636?qs=sGAEpiMZZMuqBwn8WqcFUjg%252BG1hlSMIP0F1ZoZTWMTaX2wYW3M%252Bc5g%3D%3D"><img src="https://upload.wikimedia.org/wikipedia/commons/9/9a/Mouser_Electronics_logo.svg" alt="Mouser" height="40"></a></td>
 </tr>
 <tr>
   <td>IMU BNO055 </td>
   <td>1</td>
-  <td><a href="https://eu.mouser.com/ProductDetail/Adafruit/2472?qs=N%2F3wi2MvZWDmk8dteqdybw%3D%3D"><img src="https://commons.wikimedia.org/wiki/File:Mouser_Electronics_logo.svg" alt="Mouser" height="40"></a></td>
+  <td><a href="https://eu.mouser.com/ProductDetail/Adafruit/2472?qs=N%2F3wi2MvZWDmk8dteqdybw%3D%3D"><img src="https://upload.wikimedia.org/wikipedia/commons/9/9a/Mouser_Electronics_logo.svg" alt="Mouser" height="40"></a></td>
 </tr>
   <td> LiPo Battery 3.7 V 400 mAh</td>
   <td>1</td>
-  <td><a href="https://eu.mouser.com/ProductDetail/Adafruit/3898?qs=byeeYqUIh0NUfilp6w7tLA%3D%3D"><img src="https://commons.wikimedia.org/wiki/File:Mouser_Electronics_logo.svg" alt="Mouser" height="40"></a></td>
+  <td><a href="https://eu.mouser.com/ProductDetail/Adafruit/3898?qs=byeeYqUIh0NUfilp6w7tLA%3D%3D"><img src="https://upload.wikimedia.org/wikipedia/commons/9/9a/Mouser_Electronics_logo.svg" alt="Mouser" height="40"></a></td>
 </tr>
 <tr>
   <td> 3M Red dot elecrode 2560 </td>
