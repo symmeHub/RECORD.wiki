@@ -36,30 +36,37 @@ An application running on a Docker container, synchronizes the pods, acquires, r
 <tbody>
 <tr>
   <th>Parts</th>
+  <th>Number</th>
   <th>Provider</th>
 </tr>
 <tr>
   <td>Seeed Studio XIAO ESP32C3</td>
-  <td><a href="https://eu.mouser.com/ProductDetail/Seeed-Studio/102010636?qs=sGAEpiMZZMuqBwn8WqcFUjg%252BG1hlSMIP0F1ZoZTWMTaX2wYW3M%252Bc5g%3D%3D"><img src="https://github.com/user-attachments/assets/d040cc95-abcc-4af7-b688-888258afc34c" alt="Mouser" height="40"></a></td>
+  <td>1</td>
+  <td><a href="https://eu.mouser.com/ProductDetail/Seeed-Studio/102010636?qs=sGAEpiMZZMuqBwn8WqcFUjg%252BG1hlSMIP0F1ZoZTWMTaX2wYW3M%252Bc5g%3D%3D"><img src="https://commons.wikimedia.org/wiki/File:Mouser_Electronics_logo.svg" alt="Mouser" height="40"></a></td>
 </tr>
 <tr>
   <td>IMU BNO055 </td>
-  <td><a href="https://eu.mouser.com/ProductDetail/Adafruit/2472?qs=N%2F3wi2MvZWDmk8dteqdybw%3D%3D"><img src="https://github.com/user-attachments/assets/d040cc95-abcc-4af7-b688-888258afc34c" alt="Mouser" height="40"></a></td>
+  <td>1</td>
+  <td><a href="https://eu.mouser.com/ProductDetail/Adafruit/2472?qs=N%2F3wi2MvZWDmk8dteqdybw%3D%3D"><img src="https://commons.wikimedia.org/wiki/File:Mouser_Electronics_logo.svg" alt="Mouser" height="40"></a></td>
 
 </tr>
   <td> LiPo Battery 3.7 V 400 mAh</td>
-  <td><a href="https://eu.mouser.com/ProductDetail/Adafruit/3898?qs=byeeYqUIh0NUfilp6w7tLA%3D%3D"><img src="https://github.com/user-attachments/assets/d040cc95-abcc-4af7-b688-888258afc34c" alt="Mouser" height="40"></a></td>
+  <td>1</td>
+  <td><a href="https://eu.mouser.com/ProductDetail/Adafruit/3898?qs=byeeYqUIh0NUfilp6w7tLA%3D%3D"><img src="https://commons.wikimedia.org/wiki/File:Mouser_Electronics_logo.svg" alt="Mouser" height="40"></a></td>
 </tr>
 <tr>
   <td> 3M Red dot elecrode 2560 </td>
-  <td><a href="https://www.distrimed.com/product_info.php?products_id=6057"><img src="" alt="distrimed" height="40"></a></td>
+  <td>1</td>
+  <td><a href="https://www.distrimed.com/product_info.php?products_id=6057"><img src="https://hygie31.com/wp-content/uploads/2024/07/logo-distrimed-1024x290.png" alt="distrimed" height="40"></a></td>
 </tr>
 </tr>
   <td> Switch SK12D07VG3 </td>
-  <td><a href="https://lcsc.com/product-detail/Slide-Switches_SHOU-HAN_C431547.html"><img src="" alt="LCSC" height="40"></a></td>
+  <td>1</td>
+  <td><a href="https://lcsc.com/product-detail/Slide-Switches_SHOU-HAN_C431547.html"><img src="https://static.lcsc.com/feassets/pc/images/headIcons/logo-s.png" alt="LCSC" height="40"></a></td>
 </tr>
 </tr>
   <td> NeoPixel 5050 RGB </td>
+  <td>1</td>
   <td><a href="https://www.adafruit.com/product/1655"><img src="https://upload.wikimedia.org/wikipedia/commons/9/90/Adafruit_logo.svg" alt="Adafruit" height="40"></a></td>
 </tr>
 </tbody>
