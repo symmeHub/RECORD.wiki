@@ -31,8 +31,8 @@ An application running on a Docker container, synchronizes the pods, acquires, r
 #### Shoulder Pod List of Components
 ![Image](https://github.com/user-attachments/assets/032a15ab-3642-44b4-9317-4dfbb52f3cac)
 
-<img src="https://github.com/user-attachments/assets/33761b80-6aea-450c-b799-0cbfd4452944"  width="100">
-<img src="https://github.com/user-attachments/assets/8a9a5efa-ac91-4c7f-82e7-f89a9f0467e9"  width="100">
+<img src="https://github.com/user-attachments/assets/33761b80-6aea-450c-b799-0cbfd4452944"  width="500">
+<img src="https://github.com/user-attachments/assets/8a9a5efa-ac91-4c7f-82e7-f89a9f0467e9"  width="500">
 
 <table>
 <tbody>
