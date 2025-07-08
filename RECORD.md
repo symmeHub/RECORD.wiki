@@ -51,6 +51,10 @@ An application running on a Docker container, synchronizes the pods, acquires, r
   <td> 3M Red dot elecrode 2560 </td>
   <td> https://www.distrimed.com/product_info.php?products_id=6057 </td>
 </tr>
+</tr>
+  <td> Switch SK12D07VG3 </td>
+  <td> https://lcsc.com/product-detail/Slide-Switches_SHOU-HAN_C431547.html </td>
+</tr>
 </tbody>
 </table>
 
@@ -68,10 +72,6 @@ An application running on a Docker container, synchronizes the pods, acquires, r
 </tr>
   <td> LiPo Battery 3.7 V 400 mAh </td>
   <td> https://eu.mouser.com/ProductDetail/Adafruit/3898?qs=byeeYqUIh0NUfilp6w7tLA%3D%3D </td>
-</tr>
-</tr>
-  <td> Switch SK12D07VG3 </td>
-  <td> https://lcsc.com/product-detail/Slide-Switches_SHOU-HAN_C431547.html </td>
 </tr>
 </tbody>
 </table>
