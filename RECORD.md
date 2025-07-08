@@ -63,7 +63,7 @@ An application running on a Docker container, synchronizes the pods, acquires, r
   <td>1</td>
   <td><a href="https://lcsc.com/product-detail/Slide-Switches_SHOU-HAN_C431547.html"><img src="https://static.lcsc.com/feassets/pc/images/headIcons/logo-s.png" alt="LCSC" height="40"></a></td>
 </tr>
-</tr>
+<tr>
   <td> NeoPixel 5050 RGB </td>
   <td>1</td>
   <td><a href="https://www.adafruit.com/product/1655"><img src="https://upload.wikimedia.org/wikipedia/commons/9/90/Adafruit_logo.svg" alt="Adafruit" height="40"></a></td>
