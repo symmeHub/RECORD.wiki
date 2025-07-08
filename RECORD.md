@@ -40,7 +40,7 @@ An application running on a Docker container, synchronizes the pods, acquires, r
 </tr>
 <tr>
   <td>Seeed Studio XIAO ESP32C3</td>
-  <td><a href="https://eu.mouser.com/ProductDetail/Seeed-Studio/102010636?qs=sGAEpiMZZMuqBwn8WqcFUjg%252BG1hlSMIP0F1ZoZTWMTaX2wYW3M%252Bc5g%3D%3D"><img src="https://github.com/user-attachments/assets/d040cc95-abcc-4af7-b688-888258afc34c" alt="Mouser" style="width:42px;height:42px;"></a></td>
+  <td><a href="https://eu.mouser.com/ProductDetail/Seeed-Studio/102010636?qs=sGAEpiMZZMuqBwn8WqcFUjg%252BG1hlSMIP0F1ZoZTWMTaX2wYW3M%252Bc5g%3D%3D"><img src="https://github.com/user-attachments/assets/d040cc95-abcc-4af7-b688-888258afc34c" alt="Mouser" height="20"></a></td>
 </tr>
 <tr>
   <td>IMU BNO055 </td>
