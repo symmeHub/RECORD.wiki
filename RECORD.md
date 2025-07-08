@@ -37,6 +37,7 @@ An application running on a Docker container, synchronizes the pods, acquires, r
 <table>
 <tbody>
 <tr>
+  <th>Parts</th>
   <td>Seeed Studio XIAO ESP32C3</td>
   <td>https://eu.mouser.com/ProductDetail/Seeed-Studio/102010636?qs=sGAEpiMZZMuqBwn8WqcFUjg%252BG1hlSMIP0F1ZoZTWMTaX2wYW3M%252Bc5g%3D%3D</td>
 </tr>
