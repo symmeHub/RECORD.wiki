@@ -33,6 +33,7 @@ An application running on a Docker container, synchronizes the pods, acquires, r
 
 ![Image](https://github.com/user-attachments/assets/33761b80-6aea-450c-b799-0cbfd4452944)
 ![Image](https://github.com/user-attachments/assets/8a9a5efa-ac91-4c7f-82e7-f89a9f0467e9)
+<img src="https://github.com/user-attachments/assets/8a9a5efa-ac91-4c7f-82e7-f89a9f0467e9"  width="1500">
 
 <table>
 <tbody>
