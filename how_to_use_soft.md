@@ -1,5 +1,14 @@
 # Record soft user guidelines
 
+## Table of Contents
+- [Requirements](#requirements)
+  - [Hardware](#hardware)
+  - [On your computer](#on-your-computer)
+- [Setup](#setup)
+  - [Filling the device config file](#fill-the-device-config-file)
+  - [Running soft](#running-soft)
+  - [Configuring device connection](#configure-device-connection)
+
 ## Requirements
 
 ### Hardware
@@ -15,7 +24,7 @@
 
 ## Setup
 
-### Fill the device config file
+### Filling the device config file
 Before the first use, you need to populate the device config file with the details of your IMU pods.
 1. Go to the `src/record/configs/config.yml` file. 
 2. Fill in the `imus` and `triggers` sections with the information for your devices. The details should match what you provided when setting up their Arduino code.
@@ -76,7 +85,7 @@ You will see terminal output similar to the following, and the soft GUI will lau
 
 ![soft terminal interface](./assets/record-soft-main-window.png)
 
-### Configure device connection
+### Configuring device connection
 
 Settings related to IMU pod connections can be found in the top left of the soft GUI in the dock widget called `Device Manager`.
 
