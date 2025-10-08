@@ -72,6 +72,8 @@ An Python based application, synchronizes the pods, acquires, records the data a
 </table>
 
 #### PCB
+The PCB has been designed with DipTrace freeware. The source files are available [here](https://github.com/symmeHub/RECORD/tree/main/pcb)
+
 <img src="https://github.com/user-attachments/assets/33761b80-6aea-450c-b799-0cbfd4452944"  width="300">
 <img src="https://github.com/user-attachments/assets/8a9a5efa-ac91-4c7f-82e7-f89a9f0467e9"  width="300">
 
