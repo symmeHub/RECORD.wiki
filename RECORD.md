@@ -31,7 +31,7 @@
       </p>
     </td>
     <td style="border: none;">
-      <img src="https://github.com/user-attachments/assets/c1d71623-6064-45bf-bd97-185d389aea4f" width="500">
+      <img src="https://github.com/user-attachments/assets/c1d71623-6064-45bf-bd97-185d389aea4f" width="1500">
     </td>
   </tr>
 </table>
