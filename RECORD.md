@@ -78,7 +78,8 @@ The PCB has been designed with DipTrace freeware. The source files are available
 <img src="https://github.com/user-attachments/assets/8a9a5efa-ac91-4c7f-82e7-f89a9f0467e9"  width="300">
 
 
-### Through Beam Detector Pod List of Components
+### Through Beam Detector Pod
+#### List of Components
 <table>
 <tbody>
 <tr>
