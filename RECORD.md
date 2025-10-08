@@ -1,28 +1,3 @@
-<table>
-<tbody>
-<tr>
-  <td><p>Disorders of body schema, a mental representation of the body that serves action, are central to various psychopathologies (e.g., eating disorders, schizophrenia) and medical conditions (e.g., obesity, surgeries, neurology). For these patients, there is a deviation of body representation from the boundaries of their biological body.</p></td>
-  <td><img src="https://github.com/user-attachments/assets/c1d71623-6064-45bf-bd97-185d389aea4f"  width="1500"></td>
-
-</tr>
-</tbody>
-</table>
-
-<table style="border-collapse: collapse; border: none;">
-  <tbody>
-    <tr>
-      <td style="border: none;">
-        <p>
-          Disorders of body schema, a mental representation of the body that serves action, are central to various psychopathologies (e.g., eating disorders, schizophrenia) and medical conditions (e.g., obesity, surgeries, neurology). For these patients, there is a deviation of body representation from the boundaries of their biological body.
-        </p>
-      </td>
-      <td style="border: none;">
-        <img src="https://github.com/user-attachments/assets/c1d71623-6064-45bf-bd97-185d389aea4f" width="1500">
-      </td>
-    </tr>
-  </tbody>
-</table>
-
 <table style="border-collapse: collapse; border: none;">
   <tr>
     <td style="border: none; vertical-align: top;">
