@@ -97,3 +97,14 @@ You can also connect to a single device by using the checkbox in the `Enable` co
 
 You can check the connection status of each device in the `Status` column. If the device is connected, the status will be `Connected`; otherwise it will be `Disconnected`.
 You can also check data reception from each device by clicking the `Ping imu sensors` or `Ping trigger sensors` buttons. You will see data received from each device in the `Console` dock widget at the bottom of the GUI.
+
+
+
+### Critical Point calculation
+As per [Bilhaut2023] The critical point corresponds to the SA ratio at which individuals change their mode of action, i.e. have turned their shoulders to successfully pass the obstacle. The individual critical point of each participant was determined by performing a linear bi-regression with the yaw rotation angle at tcross as a function of the width of the opening, where the critical point corresponds to intersection between the two regression lines.
+
+
+
+
+### References
+[Bilhaut2023] Bilhaut A, Ménard M, Roze O, Crétual A, Olivier AH. Locomotion behavior of chronic Non-Specific Low Back Pain (cNSLBP) participants while walking through apertures. Gait Posture. 2023 Jul;104:140-146. doi: 10.1016/j.gaitpost.2023.06.015. Epub 2023 Jun 22. PMID: 37419055.
