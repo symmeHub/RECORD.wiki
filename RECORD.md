@@ -32,9 +32,18 @@ An Python based application, synchronizes the pods, acquires, records the data a
 
 
 ### Shoulder Pod
-![Image](https://github.com/user-attachments/assets/032a15ab-3642-44b4-9317-4dfbb52f3cac)
 
-![Image](https://github.com/user-attachments/assets/c154f440-dc15-4d2e-9f2c-cfbe13ced6b5)
+<table style="border-collapse: collapse; border: none;">
+  <tr>
+    <td style="border: none; vertical-align: top;">
+![Image](https://github.com/user-attachments/assets/032a15ab-3642-44b4-9317-4dfbb52f3cac)
+    </td>
+    <td style="border: none;">
+      <img src="https://github.com/user-attachments/assets/c154f440-dc15-4d2e-9f2c-cfbe13ced6b5" width="1500">
+    </td>
+  </tr>
+</table>
+
 
 #### List of Components
 <table>
