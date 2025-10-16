@@ -27,7 +27,7 @@ For the aperture task test, the subject is wearing a _Shoulder Pod_ and is asked
 
 An Python based application, synchronizes the pods, acquires, records the data and computes the shoulder rotation angles.
 
-<img src="https://github.com/user-attachments/assets/c73c30dd-fafa-49e5-9cf6-a5f5989c2e81)" width="3000">
+<img src="https://github.com/user-attachments/assets/c73c30dd-fafa-49e5-9cf6-a5f5989c2e81" width="3000">
 
 
 
